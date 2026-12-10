@@ -19,3 +19,18 @@ html.motion-ready .scene .reveal{opacity:0;transform:translate3d(28px,0,0);trans
 @media(max-width:620px){.metric-number{font-size:clamp(3.2rem,16vw,4.9rem)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html.motion-ready .scene .reveal{opacity:1;transform:none}}
 @media print{body{overflow:visible}.site-header,.story-footer,.intro-actions,.contact-actions,.copy-email{display:none}.horizontal-story{display:block;height:auto;overflow:visible}.scene{width:100%;height:auto;overflow:visible;break-after:page}.scene-inner{padding:30px;min-height:auto}.theme-dark{background:white;color:var(--petrol)}.theme-dark p{color:var(--ink)}html.motion-ready .scene .reveal{opacity:1;transform:none}.case-card{break-inside:avoid}dialog{position:static;width:100%;height:auto;max-height:none;box-shadow:none}}
+
+
+/* Zalo CTA: subtle champagne icons, preserved across VI/EN localization. */
+.contact-actions a[href^="https://zalo.me/"]{gap:10px;white-space:normal;text-align:center}
+.contact-actions a[href^="https://zalo.me/"]::before,
+.contact-actions a[href^="https://zalo.me/"]::after{
+  content:"";display:inline-block;flex:0 0 18px;width:18px;height:18px;
+  background-repeat:no-repeat;background-position:center;background-size:contain
+}
+.contact-actions a[href^="https://zalo.me/"]::before{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23cbb68c' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z'/%3E%3C/svg%3E")
+}
+.contact-actions a[href^="https://zalo.me/"]::after{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23cbb68c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17 17 7M7 7h10v10'/%3E%3C/svg%3E")
+}
