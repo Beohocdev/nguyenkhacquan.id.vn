@@ -1,0 +1,70 @@
+/* ECI Signature: introductory chapter and 45-second bottom-edge story clock. */
+.welcome-scene{background:radial-gradient(ellipse 42% 72% at 78% 31%,#27454a 0%,transparent 76%),linear-gradient(115deg,#102b30 14%,#071b1f 100%);color:#f6f3ed;isolation:isolate;--line:rgba(196,178,146,.23)}
+.welcome-scene::before{content:"";position:absolute;inset:-30% -14%;pointer-events:none;z-index:-1;background:radial-gradient(circle at 63% 46%,rgba(195,165,121,.07),transparent 30%);animation:welcome-ambient 18s ease-in-out infinite alternate}
+.welcome-scene::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.74' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.17'/%3E%3C/svg%3E")}
+@keyframes welcome-ambient{to{transform:translate(-4%,4%) scale(1.08)}}
+.welcome-layout{max-width:1540px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(285px,.65fr);align-items:center;gap:clamp(18px,4vw,80px);padding:clamp(22px,6vh,75px) clamp(27px,7vw,115px);}
+.welcome-copy{position:relative;z-index:2;min-width:0}
+.welcome-eyebrow{display:flex;align-items:center;gap:16px;color:#ccb083;font-size:.71rem;font-weight:700;letter-spacing:.24em;line-height:1.45;margin-bottom:clamp(18px,3.1vh,32px)}
+.welcome-eyebrow-line{width:35px;height:1px;background:#c5a77a;flex-shrink:0}
+.welcome-heading{font-family:Lato,Arial,sans-serif;font-size:clamp(58px,7.2vw,118px);line-height:1.06;letter-spacing:-.065em;font-weight:500;white-space:nowrap;max-width:none}
+.welcome-hello,.welcome-name{display:block}
+.welcome-name{font-family:Lato,Arial,sans-serif;font-size:1.09em;letter-spacing:-.06em;font-weight:500;color:#d7bf98}
+.welcome-punctuation{color:#c5a77a}
+.welcome-rule{width:min(90%,520px);height:1px;background:linear-gradient(90deg,#c4a678,transparent);margin:clamp(18px,3.4vh,36px) 0 clamp(15px,2.7vh,29px)}
+.welcome-lead{max-width:660px;color:#e0e7e3;font-size:clamp(.98rem,1.12vw,1.12rem);line-height:1.78;font-weight:400}
+.welcome-lead strong{color:#fff9ed;font-weight:700}.welcome-lead em{color:#e5c99d;font-style:normal}
+.welcome-note{color:#bfcecb;max-width:600px;font-size:clamp(.87rem,1vw,1rem);line-height:1.82;margin-top:clamp(12px,2vh,22px)}
+.welcome-cta{display:inline-flex;align-items:center;gap:25px;margin-top:clamp(19px,3vh,32px);padding:15px 22px 15px 27px;background:#c5aa80;color:#0d2227;border-radius:99px;box-shadow:0 12px 40px rgba(195,165,121,.13);font-weight:700;font-size:.76rem;letter-spacing:.1em;min-height:49px;transition:transform .3s,background .3s,box-shadow .3s}
+.welcome-cta:hover{transform:translateY(-3px);background:#dbbf95;box-shadow:0 18px 55px rgba(195,165,121,.19)}.welcome-arrow{font-size:1.4rem;font-weight:400;line-height:1}
+.welcome-art{position:relative;display:flex;align-items:center;justify-content:center;min-height:min(55vh,500px);isolation:isolate}
+.welcome-halo{position:absolute;width:min(29vw,430px);aspect-ratio:1;border-radius:50%;border:1px solid rgba(205,180,142,.35);box-shadow:0 0 0 25px rgba(204,179,141,.024),0 0 0 67px rgba(204,179,141,.02),inset 0 0 85px rgba(195,165,121,.055);animation:welcome-float 9s ease-in-out infinite}
+.welcome-halo::after{content:"";position:absolute;inset:14%;border-radius:50%;border:1px dashed rgba(195,165,121,.27);animation:welcome-spin 70s linear infinite}
+.welcome-orbit{position:absolute;width:min(30vw,445px);aspect-ratio:1;animation:welcome-spin 38s linear infinite}
+.welcome-orbit::before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:8px;height:8px;border-radius:50%;background:#c8aa7e;box-shadow:0 0 25px #c8aa7e}
+.welcome-monogram{text-align:center;position:relative;z-index:1}
+.welcome-art-overline{font-size:.63rem;color:#c5a97e;letter-spacing:.25em}
+.welcome-nq{font-size:clamp(145px,16vw,235px);font-weight:700;line-height:1;letter-spacing:-.16em;padding-right:.14em;color:rgba(248,245,236,.92)}.welcome-nq span{color:#bba076}
+.welcome-art-sub{font-size:.61rem;letter-spacing:.23em;color:#bacac7}
+.welcome-art-note{position:absolute;font-size:.62rem;letter-spacing:.19em;color:#b8b6a9}.welcome-art-note-top{top:17%;left:0}.welcome-art-note-bottom{bottom:15%;right:0}
+.welcome-side-note{position:absolute;bottom:24px;right:30px;font-size:.65rem;letter-spacing:.17em;color:#91a7a3;pointer-events:none}
+@keyframes welcome-float{50%{transform:translateY(-11px)}}@keyframes welcome-spin{to{transform:rotate(360deg)}}
+.journey-path{grid-template-columns:repeat(7,minmax(0,1fr))}
+.journey-track{left:calc(100% / 14);right:calc(100% / 14)}
+.journey-dock{isolation:isolate}.journey-dock .autoplay-progress{position:absolute;inset:auto 0 0 0;height:3px;background:rgba(180,155,114,.17);pointer-events:none;overflow:hidden;z-index:4}
+.journey-dock #autoplay-progress-fill{display:block;height:100%;width:100%;background:linear-gradient(90deg,#ad9069,#e3c798);transform:scaleX(0);transform-origin:left center;will-change:transform}
+.autoplay-toggle{min-width:42px;width:42px;padding-inline:8px}.journey-context{gap:10px}
+@media(max-width:1200px){.welcome-layout{grid-template-columns:minmax(0,1fr) minmax(250px,.63fr);gap:10px;padding-inline:5vw}.welcome-heading{font-size:clamp(51px,6.6vw,91px)}.welcome-art{min-height:350px}.welcome-halo{width:min(30vw,360px)}.welcome-orbit{width:min(31vw,372px)}.welcome-nq{font-size:clamp(125px,16vw,200px)}}
+@media(max-width:900px){.welcome-layout{grid-template-columns:1fr;align-items:center;max-width:750px;padding:clamp(30px,5vh,65px) 6vw}.welcome-art{display:none}.welcome-heading{font-size:clamp(58px,10vw,97px)}.welcome-side-note{display:none}.journey-path{width:100%}.journey-stop-label{font-size:.72rem!important}.journey-stop{gap:10px}}
+@media(max-width:620px){.welcome-layout{padding:30px 7vw 35px;justify-content:flex-start}.welcome-eyebrow{font-size:.62rem;letter-spacing:.16em;margin-bottom:24px}.welcome-heading{font-size:clamp(49px,10.6vw,72px);white-space:normal;letter-spacing:-.06em}.welcome-name{font-size:1.04em}.welcome-lead{font-size:.98rem;line-height:1.76}.welcome-note{font-size:.86rem;line-height:1.74;margin-top:17px}.welcome-cta{font-size:.69rem;padding:13px 16px 13px 21px;margin-top:21px}.journey-stop-label{font-size:.64rem!important}.journey-stop{padding-inline:1px}.journey-dock .autoplay-progress{height:2px}}
+@media(max-width:370px){.welcome-heading{font-size:clamp(44px,10vw,56px)}.welcome-lead{font-size:.9rem}.welcome-note{font-size:.81rem}.journey-stop-label{font-size:.58rem!important}}
+@media(prefers-reduced-motion:reduce){.welcome-scene::before,.welcome-halo,.welcome-halo::after,.welcome-orbit{animation:none}}
+@media print{.welcome-art,.welcome-scene::before,.welcome-scene::after{display:none}.welcome-scene{background:#152c32!important;color:#f6f3ed!important}}
+/* v7.1 viewport-fit: keep the welcome CTA fully above the Journey dock. */
+@media (min-width: 901px) {
+  .welcome-layout {
+    padding-top: clamp(15px, 2.8vh, 31px);
+    padding-bottom: clamp(15px, 2.8vh, 31px);
+    gap: clamp(18px, 3vw, 58px);
+  }
+  .welcome-heading {
+    font-size: clamp(56px, 6vw, 93px);
+    line-height: 1.035;
+  }
+  .welcome-name { font-size: 1.075em; }
+  .welcome-eyebrow { margin-bottom: clamp(12px, 1.8vh, 20px); }
+  .welcome-rule { margin: clamp(11px, 1.9vh, 21px) 0 clamp(11px, 1.8vh, 20px); }
+  .welcome-lead { font-size: clamp(.92rem, 1vw, 1.035rem); line-height: 1.6; }
+  .welcome-note { margin-top: clamp(8px, 1.2vh, 15px); font-size: clamp(.84rem, .95vw, .96rem); line-height: 1.65; }
+  .welcome-cta { margin-top: clamp(12px, 1.7vh, 20px); padding: 12px 21px 12px 24px; min-height: 44px; }
+  .welcome-art { min-height: min(48vh, 430px); }
+}
+@media (max-height: 750px) and (min-width: 901px) {
+  .welcome-heading { font-size: clamp(48px, 5.15vw, 77px); }
+  .welcome-eyebrow { margin-bottom: 10px; }
+  .welcome-rule { margin: 10px 0; }
+  .welcome-lead { line-height: 1.5; }
+  .welcome-note { line-height: 1.5; margin-top: 7px; }
+  .welcome-cta { margin-top: 10px; }
+  .welcome-layout { padding-block: 12px; }
+}

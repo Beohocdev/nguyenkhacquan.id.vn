@@ -1,0 +1,74 @@
+[
+  {
+    "id": "dashboard-overview",
+    "src": "assets/evidence/dashboard-overview.jpg",
+    "title": "Performance Dashboard · Overview",
+    "caption": "SEYOUL · Interface captured on 7 December 2026. KPIs are filtered to November 2026; the daily chart shows the most recent 7 days. This illustrates the measurement system and does not substantiate another brand's achievements.",
+    "alt": "SEYOUL dashboard with performance metrics and a daily chart",
+    "case": "marketing-intelligence"
+  },
+  {
+    "id": "dashboard-platforms",
+    "src": "assets/evidence/dashboard-platforms.jpg",
+    "title": "Performance Dashboard · Platforms",
+    "caption": "SEYOUL · Views by Webcake/Landing Page and Facebook/Messenger. Shared metrics compare costs, revenue, CIDs, and performance. Captured on 7 December 2026 with the previous-month filter set to November 2026.",
+    "alt": "SEYOUL dashboard showing platform analysis for November 2026",
+    "case": "marketing-intelligence"
+  },
+  {
+    "id": "data-map",
+    "src": "assets/evidence/data-map.webp",
+    "title": "Performance Data Flow Design",
+    "caption": "UNICO · Data Map connecting Ads, POS, CIDs, and the three-tier evaluation framework. This is an architecture diagram; the Auto Ads branch is in a personal pilot.",
+    "alt": "Performance Dashboard Data Map connecting data sources and evaluation rules",
+    "case": "marketing-intelligence"
+  },
+  {
+    "id": "raumen-growth",
+    "src": "assets/evidence/raumen-growth-plan.webp",
+    "title": "Four Growth Levers",
+    "caption": "RAUMEN · Extract from the Q3–Q4/2026 plan, page 9/16. AOV, TikTok content, products, and brand infrastructure. Figures in this document are planning targets.",
+    "alt": "Page 9 of the RAUMEN plan, outlining growth levers",
+    "case": "unico-commercial"
+  },
+  {
+    "id": "raumen-channels",
+    "src": "assets/evidence/raumen-channel-model.webp",
+    "title": "Channel Roles and Customer Flows",
+    "caption": "RAUMEN · Extract from the Q3–Q4/2026 plan, page 6/16. A planning model connecting TikTok, Facebook, marketplaces, and CRM; cross-channel flows represent strategic hypotheses.",
+    "alt": "Diagram of channel roles and customer data in the RAUMEN plan",
+    "case": "unico-commercial"
+  },
+  {
+    "id": "raumen-action",
+    "src": "assets/evidence/raumen-action-plan.webp",
+    "title": "From Objectives to Execution Ownership",
+    "caption": "RAUMEN · Extract from the Q3–Q4/2026 plan, page 15/16. Channel deadlines, owners, and review cadence; this is the proposed timeline in the plan.",
+    "alt": "RAUMEN Action Plan with activities, owners, and deadlines",
+    "case": "unico-commercial"
+  },
+  {
+    "id": "ume-plan",
+    "src": "assets/evidence/ume-action-plan.webp",
+    "title": "From Strategy to Execution Cadence",
+    "caption": "ONE Group / Ume · Action Plan breaking down TikTok, Facebook, Website, and CRM activities alongside execution milestones.",
+    "alt": "Ume Action Plan mind map organized by channel and workstream",
+    "case": "one-b2c"
+  },
+  {
+    "id": "sales-sop",
+    "src": "assets/evidence/sales-sop.webp",
+    "title": "Standardizing the Sales Conversation Journey",
+    "caption": "ONE Group · Conversation handling process, with Digital, Bot, and Sales responsibilities and handoff points.",
+    "alt": "Sales process diagram from customer conversation to order",
+    "case": "one-b2c"
+  },
+  {
+    "id": "performance-funnel",
+    "src": "assets/evidence/performance-funnel.webp",
+    "title": "Funnel and Retargeting Loop Design",
+    "caption": "ONE Group · CR1–CR4 framework connecting engagement, conversations, leads, and orders. This is a method diagram, not a report of measured conversion rates.",
+    "alt": "Performance Funnel and retargeting diagram covering CR1 to CR4",
+    "case": "one-b2c"
+  }
+]

@@ -1,0 +1,134 @@
+{
+  "methods": [
+    [
+      "Build a shared understanding.",
+      "Observe, listen, and examine the underlying issue together. Make objectives and reasoning clear so everyone understands why they are taking action.",
+      "Shared direction · Evidence-based challenge"
+    ],
+    [
+      "Turn objectives into action.",
+      "Break down the problem, set priorities, and build a plan suited to each person's capabilities. Give every workstream an objective, resources, and checkpoints.",
+      "Clear priorities · Appropriate targets"
+    ],
+    [
+      "Coach through execution.",
+      "Analyze underperformance together, remove bottlenecks, and guide the response. Pair delegation with checkpoints so the team builds greater autonomy with each cycle.",
+      "Coaching · Checkpoints · Accountability"
+    ],
+    [
+      "Validate and develop.",
+      "Evaluate actual results and identify effective methods to scale. Train people, move them into roles that fit their strengths, and create opportunities for progression.",
+      "Actual results · Capability development"
+    ]
+  ],
+  "systems": [
+    [
+      "Foundation",
+      "Knowledge begins with people.",
+      "Practical observation, execution experience, and the team's judgment are the inputs to the system. Business results provide the basis for validation."
+    ],
+    [
+      "From practice",
+      "Capture what experience teaches.",
+      "Draw lessons from cases, checkpoints, and execution results to understand why an approach works in a particular context."
+    ],
+    [
+      "Standardizing capability",
+      "Turn experience into methods.",
+      "Codify analytical methods and execution skills into standards that can be taught, reviewed, and updated."
+    ],
+    [
+      "Measurement",
+      "Use identifiers to connect the data.",
+      "CID links each creative to its product, theme, and angle. Advertising, sales, and CRM data are connected to make testing progress and performance visible."
+    ],
+    [
+      "In development",
+      "Make knowledge transferable.",
+      "Organize product knowledge, creative skills, and operating experience into a shared reference, continually updated by people and market results."
+    ],
+    [
+      "System built",
+      "Make performance visible.",
+      "Five views and a three-tier evaluation framework support performance tracking. Media Buyers analyze the trends, draw conclusions, and decide how to act."
+    ],
+    [
+      "In development",
+      "Support human judgment.",
+      "Creative Intelligence aims to use codified knowledge and skills to support people, improve consistency, and reduce processing time."
+    ],
+    [
+      "Personal pilot",
+      "Package what has been validated.",
+      "Auto Ads is being developed and tested for personal use, drawing on dashboard data and rules before any broader rollout is considered."
+    ]
+  ],
+  "footnotes": {
+    "skylink-growth": "NMV is revenue after returns and cancellations. CIR is the ratio of cost to NMV. Results reflect the combined contribution of Performance, Sales, and leadership.",
+    "unico-commercial": "Metrics reflect results at brand level. The roles assigned to TikTok, Facebook, and Shopee form the channel strategy; cross-platform conversion flows have not been directly measured.",
+    "one-b2c": "Ume's growth built on an established brand and dealer network. New product results reflect the combined contribution of the Founder, R&D, Marketing, and Sales.",
+    "marketing-intelligence": "The dashboard was observed during the audit. Creative Intelligence is in development; Auto Ads remains a personal pilot."
+  },
+  "yhlCase": {
+    "id": "yhl-commerce",
+    "eyebrow": "YHL · ONLINE & LIVESTREAM",
+    "title": "Scaling Livestream Commerce",
+    "shortSummary": "Connecting the content ecosystem, entry products, paid media, and Sales conversion capacity.",
+    "metrics": [
+      {
+        "value": "116B",
+        "label": "VND online and livestream revenue in January 2020"
+      },
+      {
+        "value": "3,000–5,000",
+        "label": "orders per day sustained, with peaks of 8,000"
+      },
+      {
+        "value": "10–12B",
+        "label": "VND monthly Meta Ads budget"
+      }
+    ],
+    "context": "Online and livestream operations needed to keep expanding through new audiences, product content, and commercial offers, while aligning incoming traffic with Sales conversion capacity.",
+    "role": "Deputy Head of Marketing & Digital Marketing Manager, also providing strategic marketing support to the CEO/Founder. Worked with the Head of Marketing to expand the department from 3 to 22 people, including myself.",
+    "decisions": [
+      {
+        "title": "Define roles across the content ecosystem",
+        "text": "Organized the Founder's page, brand channels, and product pages under a consistent identity, connecting messaging, content, and livestreams."
+      },
+      {
+        "title": "Align entry products with budget timing",
+        "text": "Worked with the CEO to select entry products, bundles, and sales scripts. Allocated approximately 80% of the budget to livestreams and 20% to reach, adjusting spend to engagement levels and offer timing."
+      },
+      {
+        "title": "Keep Marketing and Sales in sync",
+        "text": "Coordinated with Sales and order-capture tools to handle livestream demand. Worked with the team to refine content and execution against revenue objectives."
+      }
+    ],
+    "outcomes": [
+      "Final online and livestream revenue reached VND 116 billion in January 2020.",
+      "Daily orders increased from 600–1,000 to a sustained 3,000–5,000, with peaks of 8,000 orders per day."
+    ],
+    "learning": "Livestream performance depends on the coordination of content, products, media investment timing, and Sales conversion capacity.",
+    "evidenceNote": "VND 116 billion represents online and livestream revenue, excluding offline sales. Results reflect the combined contribution of the whole team; the peak of 8,000 orders per day is not specifically attributed to January 2020."
+  },
+  "ui": {
+    "projectEvidence": "Project evidence",
+    "zoomIn": "Zoom in",
+    "fitToScreen": "Fit to screen",
+    "caseLoading": "Opening case study…",
+    "context": "Context",
+    "myRole": "My role",
+    "keyDecisions": "Key decisions",
+    "outcomes": "Outcomes",
+    "backToPortfolio": "Back to portfolio",
+    "viewFullCV": "View full CV",
+    "caseLoadErrorTitle": "Content could not be loaded.",
+    "caseLoadErrorText": "Close and reopen the case, or view the details in my CV.",
+    "viewCV": "View CV",
+    "emailCopied": "Email address copied.",
+    "emailFallback": "Email: nguyenkhacquan3194@gmail.com",
+    "errorEvidenceUnavailable": "Evidence unavailable",
+    "errorCaseDataUnavailable": "Case data unavailable",
+    "errorCaseNotFound": "Case not found"
+  }
+}

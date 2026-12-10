@@ -1,0 +1,134 @@
+[
+  {
+    "id": "skylink-growth",
+    "title": "Vượt trần tăng trưởng bằng Customer Economics",
+    "eyebrow": "SKYLINK RETAILS · HANVELY",
+    "shortSummary": "Kết nối Performance, CRM, Sales và mô hình squad để mở rộng tăng trưởng Hanvely trong giới hạn hiệu quả kinh doanh.",
+    "metrics": [
+      {"value": "23 tỷ", "label": "VND NMV/tháng tại cao điểm"},
+      {"value": "~43%", "label": "CIR tổng tại tháng cao điểm"},
+      {"value": "17", "label": "nhân sự Performance, Creative & Design"}
+    ],
+    "context": "Hanvely duy trì quanh mức 9–10 tỷ VND NMV/tháng nhưng khó mở rộng. Digital chủ yếu tìm khách mới, chịu áp lực CIR; trong khi tệp khách hàng cũ chưa được khai thác tương xứng. Điểm nghẽn nằm ở cách phối hợp toàn bộ hành trình khách hàng.",
+    "role": "Performance Marketing Manager, báo cáo COO; dẫn dắt 17 nhân sự và quản trị ngân sách Meta/Google khoảng 8–10 tỷ VND/tháng. Cùng COO, Sales Director và đội Dev xây phương án tăng trưởng, đo lường và tổ chức thực thi.",
+    "decisions": [
+      {
+        "title": "Mở lại dư địa từ CRM",
+        "text": "Thử nghiệm tái kích hoạt khách chưa mua lại bằng chatbot và promotion; sau tín hiệu ban đầu, phối hợp Sales phân nhóm theo chu kỳ sử dụng 30/45 ngày. Phát triển Loyalty và theo dõi tái mua để cân đối đầu tư thu hút khách mới với giá trị khách hàng hiện hữu."
+      },
+      {
+        "title": "Dùng cùng một hệ đo lường",
+        "text": "Phối hợp xây dashboard liên kết CID, lead, lead chất lượng, đơn hàng và lịch sử cuộc gọi. Digital và Sales cùng phân tích điểm gãy, thống nhất KPI: Digital điều chỉnh audience và Creative; Sales điều chỉnh quy trình và kịch bản chốt đơn."
+      },
+      {
+        "title": "Trao trách nhiệm cho từng squad",
+        "text": "Cùng COO tổ chức nhóm Media Buyer–Content Creator–Designer, chịu trách nhiệm tài nguyên, landing page và kết quả. Cơ chế ghi nhận gắn với CIR và NMV; checkpoint giúp các nhóm phối hợp và chủ động cải thiện hiệu suất."
+      }
+    ],
+    "outcomes": [
+      "Cùng đội ngũ đưa Hanvely lên đỉnh 23 tỷ VND NMV/tháng; CIR tổng khoảng 43% tại tháng đỉnh.",
+      "Trong giai đoạn thay đổi mô hình, NMV tăng từ 12 lên 16 tỷ VND/tháng. CRM đóng góp khoảng 50% doanh thu; 5 nhân sự Digital phát triển lên Senior."
+    ],
+    "learning": "Để mở rộng Performance, cần nhìn cùng lúc chi phí thu hút khách, giá trị mua lại, hiệu suất Sales và trách nhiệm đội ngũ. Các quyết định phải được kiểm định trong bức tranh kinh doanh tổng thể.",
+    "evidenceNote": "NMV là doanh thu sau hoàn/hủy. Các mốc phản ánh kết quả phối hợp của Performance, Sales và lãnh đạo; mức tăng trưởng không được quy riêng cho một can thiệp. CIR là tỷ lệ chi phí/NMV, không phải biên lợi nhuận."
+  },
+  {
+    "id": "unico-commercial",
+    "title": "Tăng giá trị đơn hàng, cải thiện Net Margin",
+    "eyebrow": "UNICO VIETNAM · THAILAND MARKET",
+    "shortSummary": "Kết hợp P&L, Product Mix, promotion và rolling forecast để cải thiện hiệu quả thương mại của thương hiệu tại thị trường Thái Lan.",
+    "metrics": [
+      {"value": "+80%", "label": "AOV từ khoảng 250k lên 450k VND"},
+      {"value": ">10%", "label": "Net Margin tháng, từ nền 5–8%"},
+      {"value": "Hằng ngày", "label": "cập nhật rolling SKU forecast"}
+    ],
+    "context": "Khi tiếp quản, thương hiệu thiếu nguồn lực tập trung và theo dõi hiệu suất. Phân tích P&L cho thấy giá bán thấp, AOV thấp và combo chưa phong phú khiến tăng doanh thu chưa chuyển thành hiệu quả lợi nhuận tương xứng.",
+    "role": "Brand Lead kiêm Performance Marketing Lead; điều phối 8 nhân sự, báo cáo BU Manager. Trực tiếp xây phương án kinh doanh và P&L; quyết định hero SKU, giá, promotion và phân bổ Ads/Booking/Affiliate trong phạm vi được giao. Kế hoạch nhập hàng trình BU Manager duyệt.",
+    "decisions": [
+      {
+        "title": "Thiết kế lại cấu trúc offer",
+        "text": "Phân tích giá bán, giá vốn và cơ cấu đơn hàng; mở rộng combo cùng SKU sang các tổ hợp nhiều sản phẩm, kết hợp quà tặng và cross-sell. Mỗi điều chỉnh được đặt trong mục tiêu giá trị đơn hàng và hiệu quả kinh doanh của thương hiệu."
+      },
+      {
+        "title": "Phân vai kênh theo chiến lược",
+        "text": "Dùng dữ liệu lịch sử và tín hiệu KOC tại Thái Lan để chọn sản phẩm chủ lực. Xây chiến lược TikTok tạo nhu cầu, Facebook nuôi dưỡng tệp, Shopee tập trung chuyển đổi; theo dõi doanh thu và chi phí từng kênh để điều chỉnh ngân sách."
+      },
+      {
+        "title": "Nối tăng trưởng với nhu cầu hàng hóa",
+        "text": "Cập nhật forecast mỗi ngày từ tồn kho, sức bán 7/30/90 ngày, tỷ trọng combo và mức dự phòng 20%. Khi mix bán lệch kế hoạch, phân tích nguyên nhân rồi điều chỉnh bán kèm, ưu đãi hoặc quà tặng để cân bằng nhu cầu SKU và đề xuất nhập hàng."
+      }
+    ],
+    "outcomes": [
+      "AOV tăng từ khoảng 250.000 lên 450.000 VND, tương đương mức tăng 80%.",
+      "Net Margin tháng cải thiện từ khoảng 5–8% lên trên 10%, cùng với việc thay đổi cấu trúc giá, combo và promotion."
+    ],
+    "learning": "Tăng trưởng cần được đánh giá bằng cả lợi nhuận tuyệt đối và tỷ suất. Doanh thu tăng nhanh đòi hỏi forecast và cơ cấu hàng hóa được cập nhật cùng nhịp để giữ khả năng kiểm soát.",
+    "evidenceNote": "Số liệu được trình bày theo các mốc đã chốt trong CV, không gắn riêng với tháng 03/2026. Vai trò TikTok–Facebook–Shopee là chiến lược triển khai; không khẳng định đã đo được luồng chuyển đổi giữa các nền tảng."
+  },
+  {
+    "id": "one-b2c",
+    "title": "Mở rộng B2C cho thương hiệu Ume",
+    "eyebrow": "ONE GROUP · SOCIAL COMMERCE & GO-TO-MARKET",
+    "shortSummary": "Phát triển kênh bán lẻ từ nền tảng đại lý, kết nối Creator Commerce, ra mắt sản phẩm và năng lực vận hành đội ngũ.",
+    "metrics": [
+      {"value": "~4 tỷ", "label": "VND doanh thu B2C/tháng"},
+      {"value": ">120", "label": "đơn U9/ngày trung bình tháng đầu"},
+      {"value": "26", "label": "nhân sự Sales, Digital & Content"}
+    ],
+    "context": "Ume đã có nhận diện thương hiệu và mạng lưới đại lý. Khi kênh đại lý suy giảm, dự án cần mở rộng bán lẻ trực tiếp, tận dụng tín hiệu thị trường và sức lan tỏa của Creator, đồng thời giữ chính sách thương mại thống nhất.",
+    "role": "Project Performance Manager, báo cáo CEO; điều hành dự án hai thương hiệu và 26 nhân sự. Lập P&L trình duyệt, quản trị Ads & Affiliate khoảng 1,9 tỷ VND/tháng theo Marketing Cost/NMV; tham gia business review và định hướng SKU cùng BOD.",
+    "decisions": [
+      {
+        "title": "Lấy TikTok Shop và Affiliate làm trọng tâm",
+        "text": "Khai thác nhận diện sẵn có, gửi mẫu cho KOC đổi review gắn giỏ hàng trong bảy ngày; phát triển tuyến Creative và Paid Media cho sản phẩm chủ lực. Đồng bộ promotion với đại lý theo chính sách giá của BOD, kết hợp CRM và cross-sell sau mua."
+      },
+      {
+        "title": "Kết nối phát triển sản phẩm với Go-to-Market",
+        "text": "Tham gia phát triển sữa tắm nước hoa U9 từ ý tưởng Founder, cùng R&D đề xuất USP, phân khúc, bao bì và trải nghiệm mẫu. Phối hợp launching, KOC và nội dung theo bối cảnh sử dụng; tiếp tục khai thác tài nguyên sự kiện và các sản phẩm bán kèm."
+      },
+      {
+        "title": "Xây năng lực vận hành có thể kế thừa",
+        "text": "Cùng Sales xây chính sách, kịch bản và hoạt động tái tiếp cận khách sau 30 ngày. Duy trì checkpoint tuần, đào tạo định kỳ và review sáu tháng; điều chuyển theo thế mạnh, cá nhân hóa mục tiêu và đồng hành để phát triển khả năng tự chủ."
+      }
+    ],
+    "outcomes": [
+      "Kênh B2C của Ume đạt khoảng 4 tỷ VND doanh thu/tháng trên nền thương hiệu hiện hữu.",
+      "U9 đạt trung bình hơn 120 đơn/ngày trong tháng đầu, vượt mục tiêu 1.000 đơn/tháng. Phát triển 01 nhân sự lên Manager và hỗ trợ phần lớn Digital tiến lên Senior/Leader."
+    ],
+    "learning": "Tín hiệu thị trường cần được chuyển thành lựa chọn kênh, sản phẩm và kế hoạch thực thi. Đội ngũ phát triển bền vững khi cùng hiểu mục tiêu, được trao trách nhiệm và được huấn luyện trong quá trình triển khai.",
+    "evidenceNote": "Doanh thu B2C không được gắn nhãn NMV khi chưa chốt định nghĩa. Số đơn U9 không được ngoại suy thành tổng tháng. Kết quả ra mắt là đóng góp phối hợp của Founder, R&D, Marketing và Sales."
+  },
+  {
+    "id": "marketing-intelligence",
+    "title": "Xây năng lực Marketing Intelligence",
+    "eyebrow": "DATA SYSTEMS · AI · OPERATIONAL KNOWLEDGE",
+    "shortSummary": "Hệ thống hóa dữ liệu và kinh nghiệm vận hành để đội ngũ nhìn rõ diễn biến, đánh giá có căn cứ và ra quyết định chủ động.",
+    "metrics": [
+      {"value": "5", "label": "góc nhìn trên Dashboard Performance"},
+      {"value": "3", "label": "tầng trong khung đánh giá hiệu suất"},
+      {"value": "CID", "label": "đơn vị định danh và theo dõi Creative"}
+    ],
+    "context": "Báo cáo rời rạc, thông tin chậm và cách đánh giá khác nhau khiến việc quản trị phụ thuộc vào tổng hợp thủ công. Nhu cầu ban đầu là kết nối các dãy số, thể hiện diễn biến và biết đội ngũ đã thử nghiệm đến đâu.",
+    "role": "Tại Skylink, cùng COO và đội Dev xây dashboard v1. Tại ONE và UNICO, trực tiếp khởi xướng, thiết kế hệ thống và phát triển với AI hỗ trợ; chịu trách nhiệm về yêu cầu quản trị, Data Map, UI/UX và cách đội ngũ sử dụng thông tin.",
+    "decisions": [
+      {
+        "title": "Định danh để đo lường nhất quán",
+        "text": "Theo dõi Creative bằng CID gắn với sản phẩm, chủ đề và angle. Tại Skylink, liên kết lead, lead chất lượng, đơn hàng và lịch sử cuộc gọi để Marketing và Sales cùng phân tích; tách chất lượng đầu vào khỏi hoạt động chăm sóc sau mua."
+      },
+      {
+        "title": "Kết nối dữ liệu với công việc quản lý",
+        "text": "Tại ONE, dùng script có AI hỗ trợ kết nối Meta Ads và Pushsale API, lưu trên Firebase, triển khai qua GitHub/Vercel. Dashboard theo dõi Media, Sales, CRM và retention; extension tổng hợp invoice hỗ trợ đối soát chi phí cuối tháng."
+      },
+      {
+        "title": "Đóng gói tri thức, giữ quyền phán đoán cho con người",
+        "text": "Tại UNICO, thiết kế năm góc nhìn và khung đánh giá ba tầng. Media Buyer đọc diễn biến, suy luận và hành động. Tiếp tục xây knowledge base và Creative Intelligence; Auto Ads đang được thử nghiệm ở phạm vi cá nhân trước khi cân nhắc mở rộng."
+      }
+    ],
+    "outcomes": [
+      "Hình thành cách theo dõi tập trung theo Creative, người thực hiện, nền tảng và sản phẩm, phục vụ checkpoint và đánh giá hiệu suất.",
+      "Đặt nền tảng tích lũy tri thức vận hành từ con người: kinh nghiệm, skill, dữ liệu, knowledge base, Dashboard, ứng dụng AI và automation."
+    ],
+    "learning": "AI hỗ trợ phát triển năng lực con người. Hệ thống cần làm rõ điều đang diễn ra, cung cấp khung đánh giá chung và được cập nhật liên tục từ kết quả thực tế của thị trường.",
+    "evidenceNote": "Dashboard đã được quan sát trong audit ECI Task 001. Creative Intelligence đang phát triển; Auto Ads là thử nghiệm cá nhân. Không công bố số giờ hoặc ngân sách tiết kiệm, ROAS uplift hay tác động triển khai toàn đội khi chưa có phép đo."
+  }
+]

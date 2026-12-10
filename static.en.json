@@ -1,0 +1,425 @@
+[
+  {
+    "selector": "meta[name='description']",
+    "attributes": {
+      "content": "Nguyễn Khắc Quân — Brand & Growth Manager. Performance Marketing, Business Growth, Brand & Commercial Management, Leadership and Digital Transformation."
+    }
+  },
+  {
+    "selector": ".skip-link",
+    "html": "Skip to content"
+  },
+  {
+    "selector": ".wordmark",
+    "attributes": {
+      "aria-label": "Nguyễn Khắc Quân, introduction"
+    }
+  },
+  {
+    "selector": "#main",
+    "attributes": {
+      "aria-label": "Executive Portfolio — a horizontal journey"
+    }
+  },
+  {
+    "selector": "#welcome",
+    "attributes": {
+      "data-title": "Introduction"
+    }
+  },
+  {
+    "selector": "#intro",
+    "attributes": {
+      "data-title": "Introduction"
+    }
+  },
+  {
+    "selector": "#impact",
+    "attributes": {
+      "data-title": "Impact"
+    }
+  },
+  {
+    "selector": "#cases",
+    "attributes": {
+      "data-title": "Case studies"
+    }
+  },
+  {
+    "selector": "#leadership",
+    "attributes": {
+      "data-title": "Leadership"
+    }
+  },
+  {
+    "selector": "#systems",
+    "attributes": {
+      "data-title": "Systems & AI"
+    }
+  },
+  {
+    "selector": "#contact",
+    "attributes": {
+      "data-title": "Connect"
+    }
+  },
+  {
+    "selector": ".hero-statement",
+    "html": "Growth through data.<br>Leadership through mindset."
+  },
+  {
+    "selector": ".intro-description",
+    "html": "Rooted in Performance Marketing. Connecting brand, business and people to grow with clarity and control."
+  },
+  {
+    "selector": ".intro-actions [data-scene='impact']",
+    "html": "Start the journey"
+  },
+  {
+    "selector": ".intro-actions [data-scene='cases']",
+    "html": "Explore the case studies"
+  },
+  {
+    "selector": ".portrait-frame img",
+    "attributes": {
+      "alt": "Nguyễn Khắc Quân seated at a table, smiling naturally"
+    }
+  },
+  {
+    "selector": ".portrait-composition figcaption > span:first-child",
+    "html": "Vietnam & Thailand"
+  },
+  {
+    "selector": "#impact-title",
+    "html": "Results in context.<br>Growth beyond the numbers."
+  },
+  {
+    "selector": ".section-heading > p:last-child",
+    "html": "Team milestones, connected to the decisions I led and the initiatives we delivered together."
+  },
+  {
+    "selector": ".impact-metric[data-case='yhl-commerce']",
+    "attributes": {
+      "aria-label": "Read the YHL case, VND 116 billion in revenue"
+    }
+  },
+  {
+    "selector": ".impact-metric[data-case='skylink-growth']",
+    "attributes": {
+      "aria-label": "Read the Skylink case, VND 23 billion in NMV"
+    }
+  },
+  {
+    "selector": ".impact-metric[data-case='unico-commercial']",
+    "attributes": {
+      "aria-label": "Read the UNICO case, 80 percent AOV growth"
+    }
+  },
+  {
+    "selector": ".impact-metric[data-case='yhl-commerce'] .metric-number small, .impact-metric[data-case='skylink-growth'] .metric-number small",
+    "html": "B"
+  },
+  {
+    "selector": ".impact-metric[data-case='yhl-commerce'] .metric-context",
+    "html": "YHL · January 2020 · VND<br>Final revenue, excluding offline sales."
+  },
+  {
+    "selector": ".impact-metric[data-case='skylink-growth'] .metric-label",
+    "html": "Peak monthly NMV"
+  },
+  {
+    "selector": ".impact-metric[data-case='skylink-growth'] .metric-context",
+    "html": "Skylink · Hanvely · VND<br>Total CIR of approximately 43% in the peak month."
+  },
+  {
+    "selector": ".impact-metric[data-case='unico-commercial'] .metric-context",
+    "html": "UNICO · Thailand<br>From approximately VND 250,000 to 450,000."
+  },
+  {
+    "selector": ".metric-read",
+    "html": "Context & contribution <b aria-hidden='true'>+</b>"
+  },
+  {
+    "selector": ".impact-caption span:first-child",
+    "html": "Marketing effectiveness"
+  },
+  {
+    "selector": ".impact-caption span:last-child",
+    "html": "Operational capability"
+  },
+  {
+    "selector": "#cases-title",
+    "html": "From bottlenecks<br>to decisions."
+  },
+  {
+    "selector": ".cases-heading > p",
+    "html": "Each case starts with a business challenge: its context, the choices made, how execution was organized, and the outcome."
+  },
+  {
+    "selector": ".case-art-type small",
+    "html": "VND billion NMV / month"
+  },
+  {
+    "selector": ".case-card[data-case='skylink-growth'] h3",
+    "html": "Breaking the<br>growth ceiling."
+  },
+  {
+    "selector": ".case-card[data-case='skylink-growth'] .case-outcome",
+    "html": "VND 23B NMV/month <span>· CIR ~43%</span>"
+  },
+  {
+    "selector": ".case-card[data-case='unico-commercial'] img",
+    "attributes": {
+      "alt": "Excerpt from the RAUMEN growth plan"
+    }
+  },
+  {
+    "selector": ".case-card[data-case='unico-commercial'] h3",
+    "html": "Order value.<br>Margin impact."
+  },
+  {
+    "selector": ".case-card[data-case='one-b2c'] img",
+    "attributes": {
+      "alt": "Ume Action Plan by channel and activity"
+    }
+  },
+  {
+    "selector": ".case-card[data-case='one-b2c'] h3",
+    "html": "Scaling B2C<br>for Ume."
+  },
+  {
+    "selector": ".case-card[data-case='one-b2c'] .case-outcome",
+    "html": "~VND 4B in monthly revenue"
+  },
+  {
+    "selector": ".case-card[data-case='marketing-intelligence'] img",
+    "attributes": {
+      "alt": "The SEYOUL Performance Dashboard interface"
+    }
+  },
+  {
+    "selector": ".case-card[data-case='marketing-intelligence'] h3",
+    "html": "Knowledge<br>that lasts."
+  },
+  {
+    "selector": ".case-card[data-case='marketing-intelligence'] .case-card-bottom",
+    "html": "From data to team capability <b aria-hidden='true'>+</b>"
+  },
+  {
+    "selector": "#leadership-title",
+    "html": "“Results are<br>the goal.<br><span>Mindset carries<br>us forward.”</span>"
+  },
+  {
+    "selector": ".leadership-quote > p:last-of-type",
+    "html": "Provide direction, maintain accountability and work alongside people so the team can achieve its goals together."
+  },
+  {
+    "selector": ".leadership-proof > span",
+    "html": "people in the ONE Group project<br><b>01 team member developed into a Manager</b>"
+  },
+  {
+    "selector": ".leadership-method > .eyebrow",
+    "html": "How I lead"
+  },
+  {
+    "selector": ".method-tabs",
+    "attributes": {
+      "aria-label": "Stages of team leadership"
+    }
+  },
+  {
+    "selector": ".leadership-principles p:nth-child(1)",
+    "html": "Empowerment with accountability."
+  },
+  {
+    "selector": ".leadership-principles p:nth-child(2)",
+    "html": "Coaching built on strengths."
+  },
+  {
+    "selector": ".leadership-principles p:nth-child(3)",
+    "html": "Checkpoints that resolve bottlenecks."
+  },
+  {
+    "selector": "#systems-title",
+    "html": "People create knowledge.<br>Systems help it endure."
+  },
+  {
+    "selector": ".systems-copy > p:last-child",
+    "html": "Dashboards reveal what is happening. People interpret and decide. AI helps organize experience, develop capability and improve consistency."
+  },
+  {
+    "selector": ".evidence-feature",
+    "attributes": {
+      "aria-label": "Open the SEYOUL Performance Dashboard image"
+    }
+  },
+  {
+    "selector": ".evidence-visual",
+    "attributes": {
+      "alt": "SEYOUL Dashboard: KPIs, daily trends and aggregated data"
+    }
+  },
+  {
+    "selector": ".evidence-feature-caption strong",
+    "html": "Performance Dashboard"
+  },
+  {
+    "selector": ".evidence-feature-caption > span:first-child > span",
+    "html": "SEYOUL · Overview"
+  },
+  {
+    "selector": ".knowledge-path",
+    "attributes": {
+      "aria-label": "Knowledge system development pathway"
+    }
+  },
+  {
+    "selector": "#system-tab-0",
+    "html": "People"
+  },
+  {
+    "selector": "#system-tab-1",
+    "html": "Experience"
+  },
+  {
+    "selector": "#system-tab-2",
+    "html": "Skills"
+  },
+  {
+    "selector": ".system-foot > span",
+    "html": "Creative Intelligence is under development.<br>Auto Ads is being tested as a personal pilot."
+  },
+  {
+    "selector": ".system-foot [data-case]",
+    "html": "Read the systems journey"
+  },
+  {
+    "selector": "#contact-title",
+    "html": "Let’s explore<br>the next growth<br><span>challenge.</span>"
+  },
+  {
+    "selector": ".contact-main > p:last-of-type",
+    "html": "I am interested in roles that connect Performance, Brand and business outcomes — with clear data, the right resources and room to develop people."
+  },
+  {
+    "selector": ".contact-actions a[href^='mailto:']",
+    "html": "Start a conversation"
+  },
+  {
+    "selector": ".copy-email",
+    "html": "Copy",
+    "attributes": {
+      "aria-label": "Copy email address"
+    }
+  },
+  {
+    "selector": ".contact-details dl > div:nth-child(2) dt",
+    "html": "Phone"
+  },
+  {
+    "selector": ".contact-details dl > div:nth-child(3) dt",
+    "html": "Professional profile"
+  },
+  {
+    "selector": ".contact-details dl > div:nth-child(4) dt",
+    "html": "Markets"
+  },
+  {
+    "selector": ".contact-details dl > div:nth-child(4) dd",
+    "html": "Vietnam & Thailand"
+  },
+  {
+    "selector": ".journey-label",
+    "html": "The journey · Scroll to explore"
+  },
+  {
+    "selector": ".journey-path",
+    "attributes": {
+      "aria-label": "Stages of the journey"
+    }
+  },
+  {
+    "selector": ".journey-stop[data-scene='intro'] .journey-stop-label",
+    "html": "Mindset"
+  },
+  {
+    "selector": ".journey-stop[data-scene='impact'] .journey-stop-label",
+    "html": "Impact"
+  },
+  {
+    "selector": ".journey-stop[data-scene='cases'] .journey-stop-label",
+    "html": "Cases"
+  },
+  {
+    "selector": ".journey-stop[data-scene='leadership'] .journey-stop-label",
+    "html": "People"
+  },
+  {
+    "selector": ".journey-stop[data-scene='systems'] .journey-stop-label",
+    "html": "Systems"
+  },
+  {
+    "selector": ".journey-stop[data-scene='contact'] .journey-stop-label",
+    "html": "Connect"
+  },
+  {
+    "selector": "#previous-scene",
+    "html": "Back",
+    "attributes": {
+      "aria-label": "Previous stage"
+    }
+  },
+  {
+    "selector": "#next-scene",
+    "html": "Next",
+    "attributes": {
+      "aria-label": "Next stage"
+    }
+  },
+  {
+    "selector": "#close-case",
+    "html": "Close <span aria-hidden='true'>×</span>"
+  },
+  {
+    "selector": ".media-toolbar > span",
+    "html": "Project evidence"
+  },
+  {
+    "selector": "#close-media",
+    "html": "Close image <span aria-hidden='true'>×</span>"
+  },
+  {
+    "selector": ".noscript-note",
+    "html": "Scroll horizontally to explore. The CV is available from the link at the top of the page."
+  },
+  {
+    "selector": "#intro",
+    "attributes": {
+      "data-title": "Mindset"
+    }
+  },
+  {
+    "selector": "#welcome .welcome-eyebrow",
+    "html": "<span class=\"welcome-eyebrow-line\"></span>00 / A PERSONAL INTRODUCTION"
+  },
+  {
+    "selector": "#welcome-title",
+    "html": "<span class=\"welcome-hello\">Hello<span class=\"welcome-punctuation\">!</span></span><span class=\"welcome-name\">I’m Quan<span class=\"welcome-punctuation\">.</span></span>"
+  },
+  {
+    "selector": "#welcome .welcome-lead",
+    "html": "My career began in <strong>Performance Marketing</strong>, where data and tangible results inform every decision. I have since expanded into <em>Brand, Business Growth and Commercial Management</em>, alongside developing teams and operating systems."
+  },
+  {
+    "selector": "#welcome .welcome-note",
+    "html": "To me, sustainable growth is about more than outcomes. It is also about the people and the way we achieve results together. Explore my capabilities, selected milestones and the case studies behind the journey."
+  },
+  {
+    "selector": "#welcome .welcome-cta-caption",
+    "html": "EXPLORE THE JOURNEY"
+  },
+  {
+    "selector": ".journey-stop[data-scene=\"welcome\"] .journey-stop-label",
+    "html": "Intro"
+  }
+]
