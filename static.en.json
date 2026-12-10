@@ -302,8 +302,8 @@
     "html": "I am interested in roles that connect Performance, Brand and business outcomes — with clear data, the right resources and room to develop people."
   },
   {
-    "selector": ".contact-actions a[href^='mailto:']",
-    "html": "Start a conversation"
+    "selector": ".contact-actions a[href^='https://zalo.me/']",
+    "html": "Chat with me on Zalo"
   },
   {
     "selector": ".copy-email",
