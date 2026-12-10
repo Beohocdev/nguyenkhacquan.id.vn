@@ -94,6 +94,8 @@
       else button.removeAttribute('aria-current');
       button.classList.toggle('is-past', i < current);
     });
+    // The Welcome cover is a single-screen scene; never restore a stale vertical scroll.
+    if (scenes[current].id === 'welcome') scenes[current].scrollTop = 0;
     document.body.dataset.tone = scenes[current].classList.contains('theme-dark') ? 'dark' : 'light';
     previous.disabled = current === 0;
     next.disabled = current === scenes.length - 1;
